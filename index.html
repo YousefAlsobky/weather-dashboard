@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly - Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">☁ Weatherly</h2>
+
+            <nav>
+                <a href="#" class="active">☀ Overview</a>
+                <a href="#">📍 Locations</a>
+                <a href="#">📅 Calendar</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Weather Dashboard</p>
+                <span>Version 1.0</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <h1>Weather Overview</h1>
+                    <p>Welcome back! Here's your weather update.</p>
+                </div>
+
+                <div class="search-box">
+                    <input type="text" id="citySearch"
+                           placeholder="Search city...">
+                    <button id="searchBtn">Search</button>
+                </div>
+            </header>
+
+            <p id="errorMessage" class="error-message"></p>
+
+            <!-- Current Weather -->
+            <section class="current-weather card">
+
+                <div class="weather-info">
+                    <p class="location" id="cityName">Cairo, Egypt</p>
+                    <h2 id="temperature">28°</h2>
+                    <p class="condition" id="condition">Sunny</p>
+                    <p class="feels-like" id="feelsLike">Feels like 30°</p>
+                </div>
+
+                <div class="weather-icon">☀️</div>
+
+                <div class="weather-date">
+                    <p id="currentDate">Sunday, December 13</p>
+                    <span>Daytime</span>
+                </div>
+
+            </section>
+
+            <!-- Hourly Forecast -->
+            <section class="section">
+
+                <div class="section-header">
+                    <h2>Today's Forecast</h2>
+                    <span>Hourly</span>
+                </div>
+
+                <div class="hourly-container" id="hourlyForecast">
+
+                    <div class="hour-card">
+                        <p>09:00 AM</p>
+                        <span>☀️</span>
+                        <h3>25°</h3>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>12:00 PM</p>
+                        <span>🌤️</span>
+                        <h3>28°</h3>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>03:00 PM</p>
+                        <span>☀️</span>
+                        <h3>30°</h3>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>06:00 PM</p>
+                        <span>🌥️</span>
+                        <h3>26°</h3>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>09:00 PM</p>
+                        <span>🌙</span>
+                        <h3>23°</h3>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Bottom Grid -->
+            <div class="bottom-grid">
+
+                <!-- Weekly Forecast -->
+                <section class="card weekly-card">
+                    <h2>7 Days Forecast</h2>
+
+                    <div id="weeklyForecast">
+
+                        <div class="day-row">
+                            <span>Monday</span>
+                            <span>☀️</span>
+                            <span>Sunny</span>
+                            <strong>29° / 21°</strong>
+                        </div>
+
+                        <div class="day-row">
+                            <span>Tuesday</span>
+                            <span>🌤️</span>
+                            <span>Partly Cloudy</span>
+                            <strong>27° / 20°</strong>
+                        </div>
+
+                        <div class="day-row">
+                            <span>Wednesday</span>
+                            <span>🌧️</span>
+                            <span>Rainy</span>
+                            <strong>24° / 18°</strong>
+                        </div>
+
+                        <div class="day-row">
+                            <span>Thursday</span>
+                            <span>☀️</span>
+                            <span>Sunny</span>
+                            <strong>30° / 22°</strong>
+                        </div>
+
+                        <div class="day-row">
+                            <span>Friday</span>
+                            <span>🌥️</span>
+                            <span>Cloudy</span>
+                            <strong>26° / 19°</strong>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Weather Details -->
+                <section class="card details-card">
+                    <h2>Weather Details</h2>
+
+                    <div class="details-grid">
+
+                        <div class="detail-item">
+                            <span>💧 Humidity</span>
+                            <h3 id="humidity">45%</h3>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>💨 Wind Speed</span>
+                            <h3 id="wind">12 km/h</h3>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>👁 Visibility</span>
+                            <h3 id="visibility">10 km</h3>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>🌡 Pressure</span>
+                            <h3 id="pressure">1012 hPa</h3>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <footer>
+                Weatherly Dashboard © 2026
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
